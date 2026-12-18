@@ -48,16 +48,22 @@ Trying to get better at programming, actually understand what I'm writing, and b
 
 ## ⚙️ My usual workflow
 
-```text
-💡 Get an idea
-  ↓
-💻 Write some code
-  ↓
-💥 Something breaks
-  ↓
-🔍 Search for the problem
-  ↓
-🔧 Fix it
-  ↓
-💥 Break something else
-  ↺
+### 💡 Get an idea
+&nbsp;&nbsp;&nbsp;&nbsp;↓
+### 💻 Write some code
+&nbsp;&nbsp;&nbsp;&nbsp;↓
+### 💥 Something breaks
+&nbsp;&nbsp;&nbsp;&nbsp;↓
+### 🔍 Search for the problem
+&nbsp;&nbsp;&nbsp;&nbsp;↓
+### 🔧 Fix it
+&nbsp;&nbsp;&nbsp;&nbsp;↓
+### 💥 Break something else
+&nbsp;&nbsp;&nbsp;&nbsp;↺
+
+---
+
+<p align="center">
+  <b>Still learning. Still experimenting.</b><br/>
+  <i>Still pretending I know what I'm doing until it works.</i> 😭
+</p>
