@@ -1,80 +1,69 @@
-👋 Hey there! I'm Kashif
+👋 Hey there! I'm Kashif!
 
-💻 Professional Coding LARPer
+<h3 align="left">
+  <img src="https://img.shields.io/badge/Professional-Coding%20LARPer-blueviolet?style=for-the-badge" />
+</h3>I'm a beginner developer who likes making things, experimenting with code, and occasionally breaking stuff in the process.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Still+learning%2C+still+experimenting.;Turning+ideas+into+actual+projects.;One+bug+at+a+time." alt="Typing SVG" />
-</p>I'm a beginner developer who enjoys experimenting with code, building small applications, developing games, and exploring new technologies.
+I don't have a formal coding background. I mostly learn by trying things myself, looking stuff up, experimenting with AI, and figuring out why something isn't working.
 
-I don't have a formal coding background. My learning process mostly consists of trial, error, debugging, and occasionally asking AI why everything stopped working.
+I know a little HTML, CSS, JavaScript, Python and SQL. I'm still learning and refreshing my basics.
 
 ---
 
-🌱 Currently Learning
+🛠️ What I use
 
-- 🌐 Web Development
-- 🐍 Python Programming
-- ⚡ JavaScript
-- 🗄️ SQL & MySQL
-- 🎮 Game Development with Godot
+Category| Tools
+💻 Code Editor| VS Code
+🐧 Environment| Linux Chromebook Terminal
+🎮 Game Development| Godot 3.6
+🤖 AI Assistants| ChatGPT, Claude
 
-🛠️ Technologies & Tools
-
-💬 Languages & Technologies
+💡 Technologies I know (or am learning)
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql" />
-</p>🔧 Development Tools
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+</p>🎨 AI & Creative Stuff
 
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,linux,git,github,godot" />
-</p>🤖 AI & Creative Tools
+I also use AI tools for:
 
-<p>
-  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>I use AI tools for:
+- Generating images, sprites and game assets.
+- Brainstorming project ideas.
+- Understanding code and debugging.
+- Experimenting with things I don't know how to build yet.
 
-- 💡 Brainstorming and learning.
-- 🐛 Debugging and understanding code.
-- 🎨 Generating images, sprites, and game assets.
-- 📝 Exploring ideas and experimenting with new projects.
+🎮 Things I'm interested in
 
-🎮 What I Like Building
+- Game development, especially 2D games.
+- Web development and small applications.
+- Pixel art and creative projects.
+- Experimenting with AI and coding.
 
-- 🕹️ 2D games and interactive experiences.
-- 🌐 Websites and small web applications.
-- 🎨 Pixel-art projects and creative experiments.
-- 🤖 Applications involving AI.
-- 💭 Random ideas that somehow become actual projects.
+📚 Currently learning
 
-⚙️ My Development Workflow
+Trying to get better at programming, understand what I'm actually writing, and become less dependent on tutorials and AI.
 
-Get an idea
+⚙️ My usual workflow
+
+💡 Get an idea
     ↓
-Start coding
+💻 Write some code
     ↓
-Something breaks
+💥 Something breaks
     ↓
-Google / AI / Documentation
+🔍 Search for the problem
     ↓
-Fix the error
+🔧 Fix it
     ↓
-It works!
-    ↓
-Find another error
+💥 Break something else
     ↺
 
-🎯 My Goal
-
-To turn the LARPing into real skills, build projects I'm proud of, and become a developer who can turn ideas into working software.
-
-One project, one bug, and one commit at a time. 🚀
-
 ---
 
 <p align="center">
-  <i>"Still learning. Still experimenting. Still breaking things."</i>
-</p><p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kashif1221&style=flat-square&color=blueviolet&label=Profile+Views" alt="Profile views" />
+  <b>Still learning. Still experimenting.</b><br/>
+  <i>Still pretending I know what I'm doing until it works.</i> 😭
 </p>
