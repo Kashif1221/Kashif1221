@@ -48,7 +48,7 @@ Trying to get better at programming, actually understand what I'm writing, and b
 
 ### ⚙️ My Usual Workflow
 
-mermaid
+```mermaid
 flowchart TD
     A([💡 Get an idea]) --> B[💻 Write code]
     B --> C{💥 Does it work?}
@@ -57,7 +57,7 @@ flowchart TD
     E --> F[🔥 Break something else]
     F --> C
     C -- Yes --> G([🚀 Ship it before it changes its mind])
-
+```
 
 ---
 
