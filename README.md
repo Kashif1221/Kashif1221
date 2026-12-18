@@ -57,7 +57,7 @@ I know a little about each of these and I'm still filling in the gaps.
 
 ### 🎯 The Goal
 
-Turn the LARPing into real skills — understand what I'm writing instead of copying it, and build projects I'm genuinely proud of. One commit at a time.
+Turn the LARPing into real skills — understand what I'm writing instead of copying it, and build projects I'm genuinely proud of.
 
 ---
 
