@@ -1,8 +1,8 @@
 # 👋 Hey there! I'm Kashif!
 
-<img src="https://img.shields.io/badge/Professional-Coding%20LARPer-blueviolet?style=for-the-badge" alt="Professional Coding LARPer" />
+<img src="https://img.shields.io/badge/Professional-Developer%20LARPer-blueviolet?style=for-the-badge" alt="Professional Developer LARPer" />
 
-I'm a beginner developer who likes making things, experimenting with code, and occasionally breaking stuff in the process.
+🎭 **Professional Developer LARPer** | Currently learning to code through aggressive trial and error. Breaking things until they work.
 
 I don't have a formal coding background. I mostly learn by trying things myself, looking stuff up, experimenting with AI, and figuring out why something isn't working. I know a little HTML, CSS, JavaScript, Python, and SQL—still learning and refreshing my basics.
 
@@ -48,18 +48,19 @@ Trying to get better at programming, actually understand what I'm writing, and b
 
 ## ⚙️ My usual workflow
 
-### 💡 Get an idea
-&nbsp;&nbsp;&nbsp;&nbsp;↓
-### 💻 Write some code
-&nbsp;&nbsp;&nbsp;&nbsp;↓
-### 💥 Something breaks
-&nbsp;&nbsp;&nbsp;&nbsp;↓
-### 🔍 Search for the problem
-&nbsp;&nbsp;&nbsp;&nbsp;↓
-### 🔧 Fix it
-&nbsp;&nbsp;&nbsp;&nbsp;↓
-### 💥 Break something else
-&nbsp;&nbsp;&nbsp;&nbsp;↺
+<p align="left">
+  <img src="https://img.shields.io/badge/💡%20Get%20an%20idea-333?style=for-the-badge" alt="Get an idea" />
+  <b> → </b>
+  <img src="https://img.shields.io/badge/💻%20Write%20code-333?style=for-the-badge" alt="Write code" />
+  <b> → </b>
+  <img src="https://img.shields.io/badge/💥%20Something%20breaks-b32d2e?style=for-the-badge" alt="Something breaks" />
+  <b> → </b>
+  <img src="https://img.shields.io/badge/🔍%20Search%20it-333?style=for-the-badge" alt="Search it" />
+  <b> → </b>
+  <img src="https://img.shields.io/badge/🔧%20Fix%20it-2e7d32?style=for-the-badge" alt="Fix it" />
+  <b> → </b>
+  <img src="https://img.shields.io/badge/💥%20Break%20something%20else%20↺-b32d2e?style=for-the-badge" alt="Break something else" />
+</p>
 
 ---
 
