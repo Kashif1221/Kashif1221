@@ -4,7 +4,7 @@
 
 🎭 **Professional Developer LARPer** | Currently learning to code through aggressive trial and error. Breaking things until they work.
 
-I don't have a formal coding background. I mostly learn by trying things myself, looking stuff up, experimenting with AI, and figuring out why something isn't working. I know a little HTML, CSS, JavaScript, Python, and SQL—still learning and refreshing my basics.
+No formal coding background—I mostly learn by building stuff, breaking it, searching why, and tinkering with AI. Still refreshing my basics.
 
 ---
 
@@ -12,12 +12,12 @@ I don't have a formal coding background. I mostly learn by trying things myself,
 
 | Category | Tools |
 | :--- | :--- |
-| 💻 Code Editor | VS Code |
+| 💻 Editor | VS Code |
 | 🐧 Environment | Linux Chromebook Terminal |
-| 🎮 Game Development | Godot 3.6 |
-| 🤖 AI Assistants | ChatGPT, Claude |
+| 🎮 Game Dev | Godot 3.6 |
+| 🤖 AI | ChatGPT, Claude |
 
-## 💡 Technologies I know (or am learning)
+## 💡 Stack & Interests
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
@@ -27,37 +27,12 @@ I don't have a formal coding background. I mostly learn by trying things myself,
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-## 🎨 AI & Creative Stuff
+- **Into:** 2D game dev, small web apps, pixel art, and creative AI experiments (sprites, brainstorming, debugging)
+- **Goal:** Understand what I'm actually writing and rely less on tutorials and AI
 
-I also use AI tools for:
-- Generating images, sprites, and game assets
-- Brainstorming project ideas
-- Understanding code and debugging
-- Experimenting with things I don't know how to build yet
+## ⚙️ My usual workflow
 
-## 🎮 Things I'm interested in
-
-- Game development, especially 2D games
-- Web development and small applications
-- Pixel art and creative projects
-- Experimenting with AI and coding
-
-## 📚 Currently learning
-
-Trying to get better at programming, actually understand what I'm writing, and become less dependent on tutorials and AI.
-
-### ⚙️ My Usual Workflow
-
-```mermaid
-flowchart TD
-    A([💡 Get an idea]) --> B[💻 Write code]
-    B --> C{💥 Does it work?}
-    C -- No --> D[🔍 Search the error]
-    D --> E[🔧 Fix it]
-    E --> F[🔥 Break something else]
-    F --> C
-    C -- Yes --> G([🚀 Ship it before it changes its mind])
-```
+> `💡 Idea` ➔ `💻 Code` ➔ `💥 Breaks` ➔ `🔍 Search` ➔ `🔧 Fix` ➔ `💥 Break something else` ↺
 
 ---
 
