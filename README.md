@@ -46,21 +46,18 @@ I also use AI tools for:
 
 Trying to get better at programming, actually understand what I'm writing, and become less dependent on tutorials and AI.
 
-## ⚙️ My usual workflow
+### ⚙️ My Usual Workflow
 
-<p align="left">
-  <img src="https://img.shields.io/badge/💡%20Get%20an%20idea-333?style=for-the-badge" alt="Get an idea" />
-  <b> → </b>
-  <img src="https://img.shields.io/badge/💻%20Write%20code-333?style=for-the-badge" alt="Write code" />
-  <b> → </b>
-  <img src="https://img.shields.io/badge/💥%20Something%20breaks-b32d2e?style=for-the-badge" alt="Something breaks" />
-  <b> → </b>
-  <img src="https://img.shields.io/badge/🔍%20Search%20it-333?style=for-the-badge" alt="Search it" />
-  <b> → </b>
-  <img src="https://img.shields.io/badge/🔧%20Fix%20it-2e7d32?style=for-the-badge" alt="Fix it" />
-  <b> → </b>
-  <img src="https://img.shields.io/badge/💥%20Break%20something%20else%20↺-b32d2e?style=for-the-badge" alt="Break something else" />
-</p>
+mermaid
+flowchart TD
+    A([💡 Get an idea]) --> B[💻 Write code]
+    B --> C{💥 Does it work?}
+    C -- No --> D[🔍 Search the error]
+    D --> E[🔧 Fix it]
+    E --> F[🔥 Break something else]
+    F --> C
+    C -- Yes --> G([🚀 Ship it before it changes its mind])
+
 
 ---
 
